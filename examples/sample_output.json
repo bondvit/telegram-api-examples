@@ -1,0 +1,73 @@
+[
+  {
+    "channel": "telegram",
+    "message_id": 445,
+    "text": "For all the features from this update, like statistics and custom limits for polls, streaming text for bots, silent scheduled messages and more – check out the full blog: https://telegram.org/blog/ai-bot-revolution-11-new-features May Features 1 • 2 • 3 • 4 • 5 • More",
+    "views": "1.32M",
+    "datetime": "2026-05-14T16:09:50+00:00",
+    "has_media": false,
+    "media_type": null,
+    "links": [
+      "https://telegram.org/blog/ai-bot-revolution-11-new-features",
+      "https://t.me/telegram/440",
+      "https://t.me/telegram/441",
+      "https://t.me/telegram/442",
+      "https://t.me/telegram/443",
+      "https://t.me/telegram/444"
+    ],
+    "is_forwarded": false,
+    "forward_from": null,
+    "reply_to": null,
+    "message_url": "https://t.me/telegram/445",
+    "parse_confidence": 1,
+    "warnings": [],
+    "scraped_at": "2026-06-06T04:08:16.396924+00:00"
+  },
+  {
+    "channel": "telegram",
+    "message_id": 444,
+    "text": "Expanded Emoji and Sticker Search. Over 100 million emoji and stickers can now be found via the search function in the sticker panel. May Features 1 • 2 • 3 • 4 • 5 • More",
+    "views": "1.08M",
+    "datetime": "2026-05-14T16:09:39+00:00",
+    "has_media": true,
+    "media_type": "video",
+    "links": [
+      "https://t.me/telegram/440",
+      "https://t.me/telegram/441",
+      "https://t.me/telegram/442",
+      "https://t.me/telegram/443",
+      "https://t.me/telegram/445"
+    ],
+    "is_forwarded": false,
+    "forward_from": null,
+    "reply_to": null,
+    "message_url": "https://t.me/telegram/444",
+    "parse_confidence": 1,
+    "warnings": [],
+    "scraped_at": "2026-06-06T04:08:16.396924+00:00"
+  },
+  {
+    "channel": "telegram",
+    "message_id": 443,
+    "text": "Custom AI Styles. The text editor allows anyone to use their own prompts to build unique styles . Each custom style has a shareable link so others users can add it to their editor. May Features 1 • 2 • 3 • 4 • 5 • More",
+    "views": "752K",
+    "datetime": "2026-05-14T16:09:19+00:00",
+    "has_media": true,
+    "media_type": "video",
+    "links": [
+      "https://t.me/telegram/435",
+      "https://t.me/telegram/440",
+      "https://t.me/telegram/441",
+      "https://t.me/telegram/442",
+      "https://t.me/telegram/444",
+      "https://t.me/telegram/445"
+    ],
+    "is_forwarded": false,
+    "forward_from": null,
+    "reply_to": null,
+    "message_url": "https://t.me/telegram/443",
+    "parse_confidence": 1,
+    "warnings": [],
+    "scraped_at": "2026-06-06T04:08:16.396924+00:00"
+  }
+]
